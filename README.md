@@ -11,7 +11,8 @@ Each day has its own folder with:
 
 | Day | Topic |
 |---|---|
-| [Day 01](Day%2001/) | Terraform introduction, installation, architecture and first EC2 instance |
+| [Day 01](Day%2001%20-%20Ec2%20Script/) | Terraform introduction, installation, architecture and first EC2 instance |
+| [Day 02](Day%2002%20-%20Variables/) | Input and output variables |
 
 ## Setup used
 
