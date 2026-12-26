@@ -14,6 +14,7 @@ Each day has its own folder with:
 | [Day 01](Day%2001%20-%20Ec2%20Script/) | Terraform introduction, installation, architecture and first EC2 instance |
 | [Day 02](Day%2002%20-%20Variables/) | Input and output variables |
 | [Day 03](Day%2003%20-%20Multiple%20Instances/) | Multiple EC2 instances with count and locals |
+| [Day 04](Day%2004%20-%20Modules/) | Terraform modules: root and child modules (EC2 + S3) |
 
 ## Setup used
 
