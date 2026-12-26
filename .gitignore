@@ -4,6 +4,7 @@
 # State files (contain real resource details - never push)
 *.tfstate
 *.tfstate.*
+**/terraform.tfstate.d/
 
 # Crash logs
 crash.log

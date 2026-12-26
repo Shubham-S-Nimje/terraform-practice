@@ -15,6 +15,7 @@ Each day has its own folder with:
 | [Day 02](Day%2002%20-%20Variables/) | Input and output variables |
 | [Day 03](Day%2003%20-%20Multiple%20Instances/) | Multiple EC2 instances with count and locals |
 | [Day 04](Day%2004%20-%20Modules/) | Terraform modules: root and child modules (EC2 + S3) |
+| [Day 05](Day%2005%20-%20Environments/) | Environments with .tfvars files, workspaces, and taint / replace |
 
 ## Setup used
 
