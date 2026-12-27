@@ -19,3 +19,6 @@ override.tf.json
 # CLI config
 .terraformrc
 terraform.rc
+
+# Local secret values (Vault role_id / secret_id)
+*.auto.tfvars

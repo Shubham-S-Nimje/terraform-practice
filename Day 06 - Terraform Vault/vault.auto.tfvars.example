@@ -1,0 +1,5 @@
+# Copy this file to vault.auto.tfvars and fill in your values.
+# vault.auto.tfvars is in .gitignore, so the real values are never pushed.
+vault_address   = "http://<vault-ec2-public-ip>:8200"
+vault_role_id   = "<role_id from: vault read auth/approle/role/terraform/role-id>"
+vault_secret_id = "<secret_id from: vault write -f auth/approle/role/terraform/secret-id>"
