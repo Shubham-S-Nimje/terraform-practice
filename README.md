@@ -18,6 +18,7 @@ Each day has its own folder with:
 | [Day 05](Day%2005%20-%20Environments/) | Environments with .tfvars files, workspaces, and taint / replace |
 | [Day 06](Day%2006%20-%20Terraform%20Vault/) | HashiCorp Vault: reading secrets in Terraform with AppRole |
 | [Day 07](Day%2007%20-%20Ec2%20Auto-scalling/) | EC2 Auto Scaling Group and S3 bucket with modules |
+| [Day 08](Day%2008%20-%20S3%20Backend/) | Terraform backend: remote state in S3 with state locking |
 
 ## Setup used
 
